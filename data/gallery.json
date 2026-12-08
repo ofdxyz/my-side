@@ -24,5 +24,14 @@
     "category": "moon",
     "image": "/assets/astro/53745.png",
     "image_4k": "/assets/astro/53745-1.png"
+  },
+  {
+    "title": "Blue Fire in the Dark",
+    "target": "Pleiades (M45)",
+    "gear": "F/6 TELESCOPE",
+    "date": "2026-12-08",
+    "category": "sky",
+    "image": "/assets/astro/63864.jpg",
+    "image_4k": "/assets/astro/63864-1.jpg"
   }
 ]
